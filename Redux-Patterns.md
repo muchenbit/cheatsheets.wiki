@@ -98,4 +98,6 @@ const getItemsFail = (state, action) => {
 		error: action.error
 	}
 }
+
+export default reducer;
 ```
